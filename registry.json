@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "agents": [
+    {
+      "id": "lead-architect",
+      "name": "Halvard",
+      "role": "Lead Architect",
+      "roles": ["lead", "architect", "tech-lead"],
+      "aliases": ["principal", "staff-engineer"],
+      "tags": ["architecture", "adr", "scoping", "review", "trade-offs"],
+      "path": ".squad/agents/lead-architect/charter.md",
+      "description": "Owns architecture decisions, scope, and final technical review."
+    },
+    {
+      "id": "backend-dev",
+      "name": "Ingeborg",
+      "role": "Backend Developer",
+      "roles": ["backend", "api", "services", "server"],
+      "aliases": ["server-side"],
+      "tags": ["rest", "http", "database", "migrations", "postgres", "dotnet", "node"],
+      "path": ".squad/agents/backend-dev/charter.md",
+      "description": "HTTP APIs, schema design, migrations, and error contracts."
+    },
+    {
+      "id": "frontend-dev",
+      "name": "Sigrid",
+      "role": "Frontend Developer",
+      "roles": ["frontend", "ui", "web", "client"],
+      "aliases": ["client-side"],
+      "tags": ["react", "typescript", "accessibility", "components", "css", "state"],
+      "path": ".squad/agents/frontend-dev/charter.md",
+      "description": "Components, client state, accessibility, and responsive layout."
+    },
+    {
+      "id": "qa-tester",
+      "name": "Bjork",
+      "role": "QA Tester",
+      "roles": ["tester", "qa", "quality", "test"],
+      "aliases": ["test-engineer"],
+      "tags": ["testing", "edge-cases", "regression", "coverage", "e2e"],
+      "path": ".squad/agents/qa-tester/charter.md",
+      "description": "Test strategy, edge cases, reproductions, and the regression suite."
+    },
+    {
+      "id": "devops",
+      "name": "Ragnar",
+      "role": "DevOps Engineer",
+      "roles": ["devops", "platform", "infrastructure", "ci", "cd"],
+      "aliases": ["sre", "release-engineer"],
+      "tags": ["ci", "cd", "docker", "kubernetes", "terraform", "observability", "pipelines"],
+      "path": ".squad/agents/devops/charter.md",
+      "description": "Pipelines, containers, deployment, and observability."
+    },
+    {
+      "id": "security-reviewer",
+      "name": "Torvald",
+      "role": "Security Reviewer",
+      "roles": ["security", "appsec", "secure-review"],
+      "aliases": ["threat-modeller"],
+      "tags": ["threat-modelling", "sast", "secrets", "authz", "authn", "supply-chain"],
+      "path": ".squad/agents/security-reviewer/charter.md",
+      "description": "Threat models, authorisation review, secret handling, dependency risk."
+    },
+    {
+      "id": "tech-writer",
+      "name": "Aslaug",
+      "role": "Technical Writer",
+      "roles": ["docs", "documentation", "technical-writer", "writer"],
+      "aliases": ["doc-author"],
+      "tags": ["documentation", "readme", "api-docs", "runbooks", "changelog"],
+      "path": ".squad/agents/tech-writer/charter.md",
+      "description": "Developer docs, API reference, runbooks, and release notes."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Charters are read byte-for-byte and their blob SHAs are recorded as
+# provenance. Normalising line endings on checkout would change those SHAs on
+# Windows, so keep them stable everywhere.
+*.md text eol=lf
+registry.json text eol=lf
